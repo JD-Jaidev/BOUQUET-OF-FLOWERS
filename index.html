@@ -1,0 +1,35 @@
+<!doctype html>
+<html lang="en">
+
+<head>
+  <meta charset="utf-8">
+  <title>Bouquet of Lights</title>
+  <meta name="claude:search"
+    content="An interactive 3D bouquet of roses, leaves, a bow and fairy lights drawn as thousands of glowing points. It turns with the cursor, can be dragged, zoomed and recoloured, and scatters on click. A web version of a Python particle flower bouquet.">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@1&family=Jost:wght@300;400&display=swap"
+    rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+  <canvas id="c" aria-label="3D bouquet of glowing lights"></canvas>
+  <canvas id="b" aria-hidden="true" style="pointer-events:none"></canvas>
+  <header>
+    <h1>Bouquet of Lights</h1>
+    <p>Move to turn it and lead the butterflies, drag to spin, click to scatter</p>
+  </header>
+  <nav>
+    <button data-t="0" aria-pressed="true">Rose</button>
+    <button data-t="1" aria-pressed="false">Lavender</button>
+    <button data-t="2" aria-pressed="false">Ocean</button>
+    <button data-t="3" aria-pressed="false">Sunset</button>
+    <button id="spin" aria-pressed="false">Auto spin</button>
+    <button id="reset">Reset view</button>
+    <button id="bud" aria-pressed="false">Close the roses</button>
+    <button id="grow">Grow again</button>
+  </nav>
+  <script src="script.js"></script>
+</body>
+
+</html>
